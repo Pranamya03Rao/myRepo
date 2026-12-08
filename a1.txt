@@ -4,5 +4,9 @@ void main(){
   printf("Hello World");
 }
 Thank You
+<<<<<<< HEAD
 Changes Made in B1.
 Successfully Updated Main Branch 
+=======
+Changes made by B2
+>>>>>>> Add note about changes made by B2
