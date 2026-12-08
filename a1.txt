@@ -1,4 +1,5 @@
-Hello World
-Welcome to GitHub
-This is a remote repository
-Next Week we have Lab Exam
+This is a Code
+#include<stdio.h>
+void main(){
+  printf("Hello World");
+}
